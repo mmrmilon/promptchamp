@@ -15,7 +15,7 @@
     "test:ci": "node scripts/ci.mjs"
   },
   "dependencies": {
-    "@neondatabase/serverless": "^1.2.1",
+    "@neondatabase/serverless": "^1.2.2",
     "pg": "^8.23.1",
     "postgres": "^4.1.1",
     "qrcode": "1.5.4"

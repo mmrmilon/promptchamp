@@ -24,7 +24,7 @@
     "@types/qrcode": "1.5.6",
     "esbuild": "^0.27.0",
     "jsqr": "1.4.0",
-    "netlify-cli": "27.19.0",
+    "netlify-cli": "27.20.1",
     "sharp": "0.35.5",
     "vite": "^7.3.0"
   }
